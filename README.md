@@ -37,12 +37,12 @@ Requirements
 
 Clone the repository:
 ```shell
-git clone https://github.com/USERNAME/api-security-auditor.git
+git clone https://github.com/ggniidk-prog/api_test
 ```
 Enter the project directory:
 
 ``shell
-cd api-security-auditor
+cd api_test
 ``
 No additional dependencies are required.
 
