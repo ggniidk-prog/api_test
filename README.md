@@ -36,12 +36,12 @@ Requirements
 ## Installation
 
 Clone the repository:
-```shell
-git clone https://github.com/ggniidk-prog/api_test
+```sh
+git clone https://github.com/ggniidk-prog/api_test.git
 ```
 Enter the project directory:
 
-``shell
+``sh
 cd api_test
 ``
 No additional dependencies are required.
@@ -50,21 +50,21 @@ Usage
 
 Basic scan
 
-```shell
+```sh
 python3 api_auditor.py -api "https://example.com/api"
 ```
 Scan with report export
-```shell
+```sh
 python3 api_auditor.py -api "https://example.com/api" -output report.json
 ```
 Select security standard
 
 2026 profile:
-```shell
+```sh
 python3 api_auditor.py -api "https://example.com/api" -standard 2026
 ```
 OWASP profile:
-```shell
+```sh
 python3 api_auditor.py -api "https://example.com/api" -standard owasp
 ```
 Available Arguments
